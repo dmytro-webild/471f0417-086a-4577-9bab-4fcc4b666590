@@ -56,7 +56,7 @@ export default function LandingPage() {
       <HeroOverlay
       title="Stickers That Tell Your Story"
       description="High-quality, durable, and uniquely designed stickers to express yourself. From laptop covers to scrapbooks, find the perfect design for every surface."
-      imageSrc="http://img.b2bpic.net/free-vector/pride-day-labels-collection_23-2148185586.jpg"
+      imageSrc="http://img.b2bpic.net/free-vector/pride-day-labels-collection_23-2148185586.jpg?_wi=1"
       showBlur={true}
       avatars={[
         {
@@ -243,7 +243,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/young-cobbler-glasses-is-working-shoe-sole-his-dark-workplace_613910-12936.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-vector/pride-day-labels-collection_23-2148185586.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/pride-day-labels-collection_23-2148185586.jpg?_wi=2",
           imageAlt: "creative designer workspace photo",
         },
       ]}
